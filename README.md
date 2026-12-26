@@ -1,6 +1,6 @@
 # 👋 Hey there, Suwethan here!  
 
-🧠 **Software Engineer** who enjoys (not really 😂) solving complex backend problems and diving deep into systems programming.  
+🧠 **Software Engineer** who enjoys solving complex backend problems and diving deep into systems programming.  
 I love exploring how software works all the way down, from **distributed microservices** to **low-level programming** in **Zig 🦎** and **C ⚙️**.
 
 ``` ⭐️ Every abstraction leaks. I like to see where. ```
